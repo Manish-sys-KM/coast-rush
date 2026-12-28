@@ -1,0 +1,6 @@
+UnityRush/Library/
+UnityRush/Temp/
+UnityRush/Logs/
+*.keystore
+*.p12
+*.jks
